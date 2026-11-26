@@ -72,3 +72,33 @@
 | [`TKT-049`](./TKT-049.md) | ⏳ Pendiente | Acervo Fotográfico y Multimedia | UI/BRAND: Sustitución de las 64 Fotografías de Stock de Unsplash por Acervo Fotográfico Auténtico de Chihuahua y Anclaje Facial 100% (object-[center_25%]) |
 | [`TKT-050`](./TKT-050.md) | ⏳ Pendiente | Enrutador Principal (`App.tsx`) | FEAT/ROUTING: Registro de los 16 Slugs Canónicos Oficiales de Programas de uwchihuahua.org (TKT-015..TKT-030) que actualmente devuelven 404 en Vivo |
 | [`TKT-051`](./TKT-051.md) | ⏳ Pendiente | `index.html`, `robots.txt`, Redes | SEO/BRAND: Inyección de Bloqueo noindex/nofollow en <head> de Pruebas + Contactos Oficiales de Marca y 6 Redes Sociales (@unitedwaychihuahua) |
+
+---
+
+### Fase 4: Noticias Headless WordPress (`/wp/`) y CMS Blindado de Portada con Previsualización (`TKT-052` al `TKT-061`)
+*Basada en la Arquitectura Técnica [`docs/arquitectura/09-arquitectura-notas-wp-y-cms-portada.md`](../arquitectura/09-arquitectura-notas-wp-y-cms-portada.md) y Esquema SQL [`docs/arquitectura/deploy_cms_portada.sql`](../arquitectura/deploy_cms_portada.sql)*
+
+| Folio Ticket | Estatus | Ámbito de Aplicación | Título Oficial y Alcance Técnico |
+| :---: | :---: | :--- | :--- |
+| [`TKT-052`](./TKT-052.md) | 📝 Listo para Resolve | `.htaccess`, `wpNewsService.ts` | INFRA/API: Configuración de Subcarpeta `/wp/` (.htaccess SPA Exclusion) y Servicio `wpNewsService.ts` (WP REST API + DOMPurify + Fallback Demo) |
+| [`TKT-053`](./TKT-053.md) | 📝 Listo para Resolve | `/noticias/`, `NewsPreview.tsx` | FEAT/UI: Vista de Archivo y Feed de Noticias `/noticias/` (Buscador, Filtros por Categoría WP, Paginación y Conexión Real de `NewsPreview` en Portada) |
+| [`TKT-054`](./TKT-054.md) | 📝 Listo para Resolve | `/noticias/:slug` | FEAT/UI: Vista Editorial de Lectura de Nota `/noticias/:slug` (Renderizado Gutenberg con Identidad UWCH, Protección Facial, Compartir y Notas Relacionadas) |
+| [`TKT-055`](./TKT-055.md) | 📝 Listo para Resolve | `/noticias/:slug`, `/wp/` | SEO/SEC: Metadatos Dinámicos por Nota (Document Title / Open Graph) y Guía + Hardening de Seguridad para Instancia WordPress en `/wp/` |
+| [`TKT-056`](./TKT-056.md) | 📝 Listo para Resolve | MySQL + `/api/cms/auth/*` | DB/BACKEND: Esquema SQL (`deploy_cms_portada.sql`) y Micro-API PHP/MySQL `/api/cms/` — Autenticación Argon2id, 2FA Obligatorio, Cookies HttpOnly, CSRF y Rate Limiting |
+| [`TKT-057`](./TKT-057.md) | 📝 Listo para Resolve | `/api/cms/revisions/*` | BACKEND/SEC: Endpoints Maker-Checker (`/api/cms/revisions/*`), Validación Estricta de Esquema, Transacciones ACID, Rollback 1 Clic, Audit Logs y Alertas SMTP |
+| [`TKT-058`](./TKT-058.md) | 📝 Listo para Resolve | `/api/cms/media/upload` | BACKEND/SEC: Endpoint de Subida Segura de Imágenes (`/api/cms/media/upload`) con Validación Magic-Bytes, Re-codificación WebP y Bloqueo de Ejecución PHP |
+| [`TKT-059`](./TKT-059.md) | 📝 Listo para Resolve | `/`, `cmsApi.ts`, `HomeRenderer` | FEAT/FRONTEND: Cliente HTTP `cmsApi.ts` e Hidratación Dinámica de Portada (`/`) vía `GET /api/cms/home-published` con Fallback Resiliente a `siteData.ts` |
+| [`TKT-060`](./TKT-060.md) | 📝 Listo para Resolve | `/admin-portada`, `/preview-portada` | FEAT/UI: Consola Privada `/admin-portada` — Login 2FA + Editor Visual Split-Screen con Guardrails de Marca UWCH, Encuadre Facial y Previsualización Real 1:1 |
+| [`TKT-061`](./TKT-061.md) | 📝 Listo para Resolve | `/admin-portada` (Aprobaciones) | FEAT/UI: Módulo de Aprobación Maker-Checker (2 Roles): Bandeja Pendientes con Comparativo En Vivo vs. Borrador, Confirmación 2FA para Publicar, Rollback y Auditoría |
+
+---
+
+### Fase 5: Optimización Móvil Urgente (`360px` – `430px`) y Fixes Críticos en Vivo (`TKT-062` al `TKT-065`) 🔴 URGENTE
+*Basada en la Auditoría Móvil en Vivo [`docs/arquitectura/10-auditoria-y-plan-optimizacion-movil.md`](../arquitectura/10-auditoria-y-plan-optimizacion-movil.md)*
+
+| Folio Ticket | Estatus | Ámbito de Aplicación | Título Oficial y Alcance Técnico |
+| :---: | :---: | :--- | :--- |
+| [`TKT-062`](./TKT-062.md) | 🚀 Enviado a Resolve | `Header`, `Drawer`, `Hero`, `InternalHero` | FIX/MOBILE: [URGENTE] Rediseño del Header Móvil, Drawer Scrollable y Compensación de Altura en Hero e InternalHero (Corrige Menú Cortado y Breadcrumb Tapado) |
+| [`TKT-063`](./TKT-063.md) | 🚀 Enviado a Resolve | `/donacion/` y barrido `pillar-red` | FIX/CRITICO: [URGENTE] Corrección de Botones Invisibles (Texto Blanco sobre Blanco por Clase `bg-pillar-red` Inexistente) e Imagen Rota `ERR_BLOCKED_BY_ORB` en `/donacion/` |
+| [`TKT-064`](./TKT-064.md) | 🚀 Enviado a Resolve | Portada (`/`): Hero, Pilares, Campaña, RSE | FIX/MOBILE: [URGENTE] Optimización Responsive de Portada — Hero Rotor Split Móvil, Pilares Legibles, Encuadre Facial en Campaña y Co-Branding sin Desbordes |
+| [`TKT-065`](./TKT-065.md) | 🚀 Enviado a Resolve | Todas las Vistas Internas + `Footer` | FIX/MOBILE: [URGENTE] Pulido Responsive Integral de Vistas Internas (`360px`–`430px`), Ritmo de Espaciados, Touch Targets 44px y Tablas/Formularios Móviles |
