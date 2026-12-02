@@ -84,12 +84,12 @@
 | [`TKT-053`](./TKT-053.md) | 🚀 Enviado a Resolve | `/noticias/`, `NewsPreview.tsx` | FEAT/UI: Vista de Archivo y Feed de Noticias `/noticias/` (Buscador, Filtros por Categoría WP, Paginación y Conexión Real de `NewsPreview` en Portada) |
 | [`TKT-054`](./TKT-054.md) | 🚀 Enviado a Resolve | `/noticias/:slug` | FEAT/UI: Vista Editorial de Lectura de Nota `/noticias/:slug` (Renderizado Gutenberg con Identidad UWCH, Protección Facial, Compartir y Notas Relacionadas) |
 | [`TKT-055`](./TKT-055.md) | 📝 Listo para Resolve | `/noticias/:slug`, `/wp/` | SEO/SEC: Metadatos Dinámicos por Nota (Document Title / Open Graph) y Guía + Hardening de Seguridad para Instancia WordPress en `/wp/` |
-| [`TKT-056`](./TKT-056.md) | 📝 Listo para Resolve | MySQL + `/api/cms/auth/*` | DB/BACKEND: Esquema SQL (`deploy_cms_portada.sql`) y Micro-API PHP/MySQL `/api/cms/` — Autenticación Argon2id, 2FA Obligatorio, Cookies HttpOnly, CSRF y Rate Limiting |
-| [`TKT-057`](./TKT-057.md) | 📝 Listo para Resolve | `/api/cms/revisions/*` | BACKEND/SEC: Endpoints Maker-Checker (`/api/cms/revisions/*`), Validación Estricta de Esquema, Transacciones ACID, Rollback 1 Clic, Audit Logs y Alertas SMTP |
-| [`TKT-058`](./TKT-058.md) | 📝 Listo para Resolve | `/api/cms/media/upload` | BACKEND/SEC: Endpoint de Subida Segura de Imágenes (`/api/cms/media/upload`) con Validación Magic-Bytes, Re-codificación WebP y Bloqueo de Ejecución PHP |
-| [`TKT-059`](./TKT-059.md) | 📝 Listo para Resolve | `/`, `cmsApi.ts`, `HomeRenderer` | FEAT/FRONTEND: Cliente HTTP `cmsApi.ts` e Hidratación Dinámica de Portada (`/`) vía `GET /api/cms/home-published` con Fallback Resiliente a `siteData.ts` |
-| [`TKT-060`](./TKT-060.md) | 📝 Listo para Resolve | `/admin-portada`, `/preview-portada` | FEAT/UI: Consola Privada `/admin-portada` — Login 2FA + Editor Visual Split-Screen con Guardrails de Marca UWCH, Encuadre Facial y Previsualización Real 1:1 |
-| [`TKT-061`](./TKT-061.md) | 📝 Listo para Resolve | `/admin-portada` (Aprobaciones) | FEAT/UI: Módulo de Aprobación Maker-Checker (2 Roles): Bandeja Pendientes con Comparativo En Vivo vs. Borrador, Confirmación 2FA para Publicar, Rollback y Auditoría |
+| [`TKT-056`](./TKT-056.md) | 🚀 Enviado a Resolve | MySQL + `/api/cms/auth/*` | DB/BACKEND: Esquema SQL (`deploy_cms_portada.sql`) y Micro-API PHP/MySQL `/api/cms/` — Autenticación Argon2id, 2FA Obligatorio, Cookies HttpOnly, CSRF y Rate Limiting |
+| [`TKT-057`](./TKT-057.md) | 🚀 Enviado a Resolve | `/api/cms/revisions/*` | BACKEND/SEC: Endpoints Maker-Checker (`/api/cms/revisions/*`), Validación Estricta de Esquema, Transacciones ACID, Rollback 1 Clic, Audit Logs y Alertas SMTP |
+| [`TKT-058`](./TKT-058.md) | 🚀 Enviado a Resolve | `/api/cms/media/upload` | BACKEND/SEC: Endpoint de Subida Segura de Imágenes (`/api/cms/media/upload`) con Validación Magic-Bytes, Re-codificación WebP y Bloqueo de Ejecución PHP |
+| [`TKT-059`](./TKT-059.md) | 🚀 Enviado a Resolve | `/`, `cmsApi.ts`, `HomeRenderer` | FEAT/FRONTEND: Cliente HTTP `cmsApi.ts` e Hidratación Dinámica de Portada (`/`) vía `GET /api/cms/home-published` con Fallback Resiliente a `siteData.ts` |
+| [`TKT-060`](./TKT-060.md) | 🚀 Enviado a Resolve | `/admin-portada`, `/preview-portada` | FEAT/UI: Consola Privada `/admin-portada` — Login 2FA + Editor Visual Split-Screen con Guardrails de Marca UWCH, Encuadre Facial y Previsualización Real 1:1 |
+| [`TKT-061`](./TKT-061.md) | 🚀 Enviado a Resolve | `/admin-portada` (Aprobaciones) | FEAT/UI: Módulo de Aprobación Maker-Checker (2 Roles): Bandeja Pendientes con Comparativo En Vivo vs. Borrador, Confirmación 2FA para Publicar, Rollback y Auditoría |
 
 ---
 
