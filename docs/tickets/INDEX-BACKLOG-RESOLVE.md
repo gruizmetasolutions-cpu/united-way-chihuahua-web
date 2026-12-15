@@ -80,16 +80,16 @@
 
 | Folio Ticket | Estatus | Ámbito de Aplicación | Título Oficial y Alcance Técnico |
 | :---: | :---: | :--- | :--- |
-| [`TKT-052`](./TKT-052.md) | 🚀 Enviado a Resolve | `.htaccess`, `wpNewsService.ts` | INFRA/API: Configuración de Subcarpeta `/wp/` (.htaccess SPA Exclusion) y Servicio `wpNewsService.ts` (WP REST API + DOMPurify + Fallback Demo) |
-| [`TKT-053`](./TKT-053.md) | 🚀 Enviado a Resolve | `/noticias/`, `NewsPreview.tsx` | FEAT/UI: Vista de Archivo y Feed de Noticias `/noticias/` (Buscador, Filtros por Categoría WP, Paginación y Conexión Real de `NewsPreview` en Portada) |
-| [`TKT-054`](./TKT-054.md) | 🚀 Enviado a Resolve | `/noticias/:slug` | FEAT/UI: Vista Editorial de Lectura de Nota `/noticias/:slug` (Renderizado Gutenberg con Identidad UWCH, Protección Facial, Compartir y Notas Relacionadas) |
+| [`TKT-052`](./TKT-052.md) | ✅ Desplegado en Vivo | `.htaccess`, `wpNewsService.ts` | INFRA/API: Configuración de Subcarpeta `/wp/` (.htaccess SPA Exclusion) y Servicio `wpNewsService.ts` (WP REST API + DOMPurify + Fallback Demo) |
+| [`TKT-053`](./TKT-053.md) | ✅ Desplegado en Vivo | `/noticias/`, `NewsPreview.tsx` | FEAT/UI: Vista de Archivo y Feed de Noticias `/noticias/` (Buscador, Filtros por Categoría WP, Paginación y Conexión Real de `NewsPreview` en Portada) |
+| [`TKT-054`](./TKT-054.md) | ✅ Desplegado en Vivo | `/noticias/:slug` | FEAT/UI: Vista Editorial de Lectura de Nota `/noticias/:slug` (Renderizado Gutenberg con Identidad UWCH, Protección Facial, Compartir y Notas Relacionadas) |
 | [`TKT-055`](./TKT-055.md) | 📝 Listo para Resolve | `/noticias/:slug`, `/wp/` | SEO/SEC: Metadatos Dinámicos por Nota (Document Title / Open Graph) y Guía + Hardening de Seguridad para Instancia WordPress en `/wp/` |
-| [`TKT-056`](./TKT-056.md) | 🚀 Enviado a Resolve | MySQL + `/api/cms/auth/*` | DB/BACKEND: Esquema SQL (`deploy_cms_portada.sql`) y Micro-API PHP/MySQL `/api/cms/` — Autenticación Argon2id, 2FA Obligatorio, Cookies HttpOnly, CSRF y Rate Limiting |
-| [`TKT-057`](./TKT-057.md) | 🚀 Enviado a Resolve | `/api/cms/revisions/*` | BACKEND/SEC: Endpoints Maker-Checker (`/api/cms/revisions/*`), Validación Estricta de Esquema, Transacciones ACID, Rollback 1 Clic, Audit Logs y Alertas SMTP |
-| [`TKT-058`](./TKT-058.md) | 🚀 Enviado a Resolve | `/api/cms/media/upload` | BACKEND/SEC: Endpoint de Subida Segura de Imágenes (`/api/cms/media/upload`) con Validación Magic-Bytes, Re-codificación WebP y Bloqueo de Ejecución PHP |
-| [`TKT-059`](./TKT-059.md) | 🚀 Enviado a Resolve | `/`, `cmsApi.ts`, `HomeRenderer` | FEAT/FRONTEND: Cliente HTTP `cmsApi.ts` e Hidratación Dinámica de Portada (`/`) vía `GET /api/cms/home-published` con Fallback Resiliente a `siteData.ts` |
-| [`TKT-060`](./TKT-060.md) | 🚀 Enviado a Resolve | `/admin-portada`, `/preview-portada` | FEAT/UI: Consola Privada `/admin-portada` — Login 2FA + Editor Visual Split-Screen con Guardrails de Marca UWCH, Encuadre Facial y Previsualización Real 1:1 |
-| [`TKT-061`](./TKT-061.md) | 🚀 Enviado a Resolve | `/admin-portada` (Aprobaciones) | FEAT/UI: Módulo de Aprobación Maker-Checker (2 Roles): Bandeja Pendientes con Comparativo En Vivo vs. Borrador, Confirmación 2FA para Publicar, Rollback y Auditoría |
+| [`TKT-056`](./TKT-056.md) | ✅ Desplegado en Vivo | MySQL + `/api/cms/auth/*` | DB/BACKEND: Esquema SQL (`deploy_cms_portada.sql`) y Micro-API PHP/MySQL `/api/cms/` — Autenticación Argon2id, 2FA Obligatorio, Cookies HttpOnly, CSRF y Rate Limiting |
+| [`TKT-057`](./TKT-057.md) | ✅ Desplegado en Vivo | `/api/cms/revisions/*` | BACKEND/SEC: Endpoints Maker-Checker (`/api/cms/revisions/*`), Validación Estricta de Esquema, Transacciones ACID, Rollback 1 Clic, Audit Logs y Alertas SMTP |
+| [`TKT-058`](./TKT-058.md) | ✅ Desplegado en Vivo | `/api/cms/media/upload` | BACKEND/SEC: Endpoint de Subida Segura de Imágenes (`/api/cms/media/upload`) con Validación Magic-Bytes, Re-codificación WebP y Bloqueo de Ejecución PHP |
+| [`TKT-059`](./TKT-059.md) | ✅ Desplegado en Vivo | `/`, `cmsApi.ts`, `HomeRenderer` | FEAT/FRONTEND: Cliente HTTP `cmsApi.ts` e Hidratación Dinámica de Portada (`/`) vía `GET /api/cms/home-published` con Fallback Resiliente a `siteData.ts` |
+| [`TKT-060`](./TKT-060.md) | ✅ Desplegado en Vivo | `/admin-portada`, `/preview-portada` | FEAT/UI: Consola Privada `/admin-portada` — Login 2FA + Editor Visual Split-Screen con Guardrails de Marca UWCH, Encuadre Facial y Previsualización Real 1:1 |
+| [`TKT-061`](./TKT-061.md) | ✅ Desplegado en Vivo | `/admin-portada` (Aprobaciones) | FEAT/UI: Módulo de Aprobación Maker-Checker (2 Roles): Bandeja Pendientes con Comparativo En Vivo vs. Borrador, Confirmación 2FA para Publicar, Rollback y Auditoría |
 
 ---
 
@@ -98,10 +98,10 @@
 
 | Folio Ticket | Estatus | Ámbito de Aplicación | Título Oficial y Alcance Técnico |
 | :---: | :---: | :--- | :--- |
-| [`TKT-062`](./TKT-062.md) | 🚀 Enviado a Resolve | `Header`, `Drawer`, `Hero`, `InternalHero` | FIX/MOBILE: [URGENTE] Rediseño del Header Móvil, Drawer Scrollable y Compensación de Altura en Hero e InternalHero (Corrige Menú Cortado y Breadcrumb Tapado) |
-| [`TKT-063`](./TKT-063.md) | 🚀 Enviado a Resolve | `/donacion/` y barrido `pillar-red` | FIX/CRITICO: [URGENTE] Corrección de Botones Invisibles (Texto Blanco sobre Blanco por Clase `bg-pillar-red` Inexistente) e Imagen Rota `ERR_BLOCKED_BY_ORB` en `/donacion/` |
-| [`TKT-064`](./TKT-064.md) | 🚀 Enviado a Resolve | Portada (`/`): Hero, Pilares, Campaña, RSE | FIX/MOBILE: [URGENTE] Optimización Responsive de Portada — Hero Rotor Split Móvil, Pilares Legibles, Encuadre Facial en Campaña y Co-Branding sin Desbordes |
-| [`TKT-065`](./TKT-065.md) | 🚀 Enviado a Resolve | Todas las Vistas Internas + `Footer` | FIX/MOBILE: [URGENTE] Pulido Responsive Integral de Vistas Internas (`360px`–`430px`), Ritmo de Espaciados, Touch Targets 44px y Tablas/Formularios Móviles |
+| [`TKT-062`](./TKT-062.md) | ✅ Desplegado en Vivo | `Header`, `Drawer`, `Hero`, `InternalHero` | FIX/MOBILE: [URGENTE] Rediseño del Header Móvil, Drawer Scrollable y Compensación de Altura en Hero e InternalHero (Corrige Menú Cortado y Breadcrumb Tapado) |
+| [`TKT-063`](./TKT-063.md) | ✅ Desplegado en Vivo | `/donacion/` y barrido `pillar-red` | FIX/CRITICO: [URGENTE] Corrección de Botones Invisibles (Texto Blanco sobre Blanco por Clase `bg-pillar-red` Inexistente) e Imagen Rota `ERR_BLOCKED_BY_ORB` en `/donacion/` |
+| [`TKT-064`](./TKT-064.md) | ✅ Desplegado en Vivo | Portada (`/`): Hero, Pilares, Campaña, RSE | FIX/MOBILE: [URGENTE] Optimización Responsive de Portada — Hero Rotor Split Móvil, Pilares Legibles, Encuadre Facial en Campaña y Co-Branding sin Desbordes |
+| [`TKT-065`](./TKT-065.md) | ✅ Desplegado en Vivo | Todas las Vistas Internas + `Footer` | FIX/MOBILE: [URGENTE] Pulido Responsive Integral de Vistas Internas (`360px`–`430px`), Ritmo de Espaciados, Touch Targets 44px y Tablas/Formularios Móviles |
 
 ---
 
@@ -110,12 +110,24 @@
 
 | Folio Ticket | Estatus | Ámbito de Aplicación | Título Oficial y Alcance Técnico |
 | :---: | :---: | :--- | :--- |
-| [`TKT-066`](./TKT-066.md) | 🚀 Enviado a Resolve | Servidor `public_html/wp/` + MySQL | INFRA/WORDPRESS: Creación de Subcarpeta `public_html/wp/`, Provisión de BD MySQL Dedicada, Instalación Limpia de WordPress (`es_MX` + WP REST API) y Notas Semilla |
-| [`TKT-067`](./TKT-067.md) | 🚀 Enviado a Resolve | `Header`, `Footer`, `Co-Branding` | UI/BRAND: Header y Footer — Eliminación Total del TopBar Superior, Cambio Definitivo a Logo Estándar (Sin 35 Aniversario) e Íconos de Redes en Blanco Puro |
-| [`TKT-068`](./TKT-068.md) | 🚀 Enviado a Resolve | `HeroRotor` (Portada) | FEAT/UI: Rediseño del Hero Rotor — 4 Colores Sólidos de Marca por Slide (Sin Degradados), Sin Tags, Un Solo CTA y Controles Intuitivos (Flechas/Dots y Tabs sin Numeración) |
-| [`TKT-069`](./TKT-069.md) | 🚀 Enviado a Resolve | Portada (`/`) e `ImpactSelector` | FEAT/UI: Nuevo Orden de Secciones en Portada y Simplificación de Tarjetas "Nuestro Impacto" (Sin Cifras ni Programas Clave + Reasignación Verde/Naranja) |
-| [`TKT-070`](./TKT-070.md) | 🚀 Enviado a Resolve | `WaveStats`, Tarjetas y Subpáginas | UI/BRAND: Ajuste Gráfico de "Impacto Colectivo" (Doble Línea Curva sin Degradados), Reducción de Azul Oscuro y Tarjetas Cuadradas con Arcos Internos |
-| [`TKT-071`](./TKT-071.md) | 🚀 Enviado a Resolve | Global (Portada, Hubs y Subpáginas) | UI/SEO: Eliminación Visual de "Eyebrow Tags" / Píldoras Superiores en Portada, Hubs de Pilar y Subpáginas (Ocultación Semántica `sr-only`) |
-| [`TKT-072`](./TKT-072.md) | 🚀 Enviado a Resolve | `/nosotrosequipo/`, `/patronato/` | FEAT/UI: Reestructuración de `/nosotrosequipo/` (Solo Erika Ramírez con Foto en Bloque Azul) y `/patronato/` (Hero Fotográfico Amplio + Listado Ejecutivo sin Fotos) |
-| [`TKT-073`](./TKT-073.md) | 🚀 Enviado a Resolve | 16 Programas y `/donacion/` | FEAT/DONACIONES: Retiro de "Apoyar este Programa" en Subprogramas (Activo Solo en Becas), Landing `/donacion/` para Google Ads con Givecloud y Galería Mosaico |
-| [`TKT-074`](./TKT-074.md) | 🚀 Enviado a Resolve | Legales y `/gobernanza/` | CONTENT/LEGAL: Homologación de `/terminos-y-condiciones/`, `/aviso-de-privacidad/` (`Fondo Unido Chihuahua` + `comunicacion@uwchihuahua.org`) y Depuración de `/gobernanza/` |
+| [`TKT-066`](./TKT-066.md) | ✅ Desplegado en Vivo | Servidor `public_html/wp/` + MySQL | INFRA/WORDPRESS: Creación de Subcarpeta `public_html/wp/`, Provisión de BD MySQL Dedicada, Instalación Limpia de WordPress (`es_MX` + WP REST API) y Notas Semilla |
+| [`TKT-067`](./TKT-067.md) | ✅ Desplegado en Vivo | `Header`, `Footer`, `Co-Branding` | UI/BRAND: Header y Footer — Eliminación Total del TopBar Superior, Cambio Definitivo a Logo Estándar (Sin 35 Aniversario) e Íconos de Redes en Blanco Puro |
+| [`TKT-068`](./TKT-068.md) | ✅ Desplegado en Vivo | `HeroRotor` (Portada) | FEAT/UI: Rediseño del Hero Rotor — 4 Colores Sólidos de Marca por Slide (Sin Degradados), Sin Tags, Un Solo CTA y Controles Intuitivos (Flechas/Dots y Tabs sin Numeración) |
+| [`TKT-069`](./TKT-069.md) | ✅ Desplegado en Vivo | Portada (`/`) e `ImpactSelector` | FEAT/UI: Nuevo Orden de Secciones en Portada y Simplificación de Tarjetas "Nuestro Impacto" (Sin Cifras ni Programas Clave + Reasignación Verde/Naranja) |
+| [`TKT-070`](./TKT-070.md) | ✅ Desplegado en Vivo | `WaveStats`, Tarjetas y Subpáginas | UI/BRAND: Ajuste Gráfico de "Impacto Colectivo" (Doble Línea Curva sin Degradados), Reducción de Azul Oscuro y Tarjetas Cuadradas con Arcos Internos |
+| [`TKT-071`](./TKT-071.md) | ✅ Desplegado en Vivo | Global (Portada, Hubs y Subpáginas) | UI/SEO: Eliminación Visual de "Eyebrow Tags" / Píldoras Superiores en Portada, Hubs de Pilar y Subpáginas (Ocultación Semántica `sr-only`) |
+| [`TKT-072`](./TKT-072.md) | ✅ Desplegado en Vivo | `/nosotrosequipo/`, `/patronato/` | FEAT/UI: Reestructuración de `/nosotrosequipo/` (Solo Erika Ramírez con Foto en Bloque Azul) y `/patronato/` (Hero Fotográfico Amplio + Listado Ejecutivo sin Fotos) |
+| [`TKT-073`](./TKT-073.md) | ✅ Desplegado en Vivo | 16 Programas y `/donacion/` | FEAT/DONACIONES: Retiro de "Apoyar este Programa" en Subprogramas (Activo Solo en Becas), Landing `/donacion/` para Google Ads con Givecloud y Galería Mosaico |
+| [`TKT-074`](./TKT-074.md) | ✅ Desplegado en Vivo | Legales y `/gobernanza/` | CONTENT/LEGAL: Homologación de `/terminos-y-condiciones/`, `/aviso-de-privacidad/` (`Fondo Unido Chihuahua` + `comunicacion@uwchihuahua.org`) y Depuración de `/gobernanza/` |
+
+---
+
+### Fase 7: Ajustes Pos-Auditoría En Vivo, Curación WP con Notas Ficticias y Accesos (`TKT-075` al `TKT-078`) 🔴 ACTIVO
+*Derivada de la Auditoría En Vivo del 14 de Diciembre de 2026 (`Desktop 1440px` + `Móvil 390px`)*
+
+| Folio Ticket | Estatus | Ámbito de Aplicación | Título Oficial y Alcance Técnico |
+| :---: | :---: | :--- | :--- |
+| [`TKT-075`](./TKT-075.md) | 🚀 Enviado a Resolve | `public_html/assets/brand/` | FIX/BRAND: Reposición de Binarios PNG Auténticos del Logotipo Estándar (Sin '35 Aniversario') en Servidor para Header, Footer y Co-Branding |
+| [`TKT-076`](./TKT-076.md) | 🚀 Enviado a Resolve | `/noticias/:slug`, `Header`, `HeroRotor`, `CorporateRSE` | FIX/UI: Fix de Contraste Ilegible en Badge de Nota (`/noticias/:slug`), Colores Menú Nuestro Impacto, Limpieza Textos Internos y Pulido Móvil Tabs/Co-Branding |
+| [`TKT-077`](./TKT-077.md) | 🚀 Enviado a Resolve | Instancia WordPress `/wp/` | CONTENT/WP: Curación Inicial en WordPress (`/wp/`): Eliminar '¡Hola mundo!', Cargar Fotos Auténticas en Mediateca e Inyectar 2 Notas Ficticias Enriquecidas de Prueba |
+| [`TKT-078`](./TKT-078.md) | 🚀 Enviado a Resolve | `/admin-portada` + `/wp/wp-login.php` | ACCESS/OPS: Alta de Usuario de Prueba en WordPress (`/wp/`) y Entrega Privada de Credenciales Funcionales para `/admin-portada` y `/wp/wp-login.php` |
