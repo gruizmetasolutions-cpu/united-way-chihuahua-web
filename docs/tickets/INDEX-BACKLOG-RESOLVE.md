@@ -122,12 +122,22 @@
 
 ---
 
-### Fase 7: Ajustes Pos-Auditoría En Vivo, Curación WP con Notas Ficticias y Accesos (`TKT-075` al `TKT-078`) 🔴 ACTIVO
+### Fase 7: Ajustes Pos-Auditoría En Vivo, Curación WP con Notas Ficticias y Accesos (`TKT-075` al `TKT-078`)
 *Derivada de la Auditoría En Vivo del 14 de Diciembre de 2026 (`Desktop 1440px` + `Móvil 390px`)*
 
 | Folio Ticket | Estatus | Ámbito de Aplicación | Título Oficial y Alcance Técnico |
 | :---: | :---: | :--- | :--- |
-| [`TKT-075`](./TKT-075.md) | 🚀 Enviado a Resolve | `public_html/assets/brand/` | FIX/BRAND: Reposición de Binarios PNG Auténticos del Logotipo Estándar (Sin '35 Aniversario') en Servidor para Header, Footer y Co-Branding |
-| [`TKT-076`](./TKT-076.md) | 🚀 Enviado a Resolve | `/noticias/:slug`, `Header`, `HeroRotor`, `CorporateRSE` | FIX/UI: Fix de Contraste Ilegible en Badge de Nota (`/noticias/:slug`), Colores Menú Nuestro Impacto, Limpieza Textos Internos y Pulido Móvil Tabs/Co-Branding |
-| [`TKT-077`](./TKT-077.md) | 🚀 Enviado a Resolve | Instancia WordPress `/wp/` | CONTENT/WP: Curación Inicial en WordPress (`/wp/`): Eliminar '¡Hola mundo!', Cargar Fotos Auténticas en Mediateca e Inyectar 2 Notas Ficticias Enriquecidas de Prueba |
-| [`TKT-078`](./TKT-078.md) | 🚀 Enviado a Resolve | `/admin-portada` + `/wp/wp-login.php` | ACCESS/OPS: Alta de Usuario de Prueba en WordPress (`/wp/`) y Entrega Privada de Credenciales Funcionales para `/admin-portada` y `/wp/wp-login.php` |
+| [`TKT-075`](./TKT-075.md) | ✅ Desplegado en Vivo | `public_html/assets/brand/` | FIX/BRAND: Reposición de Binarios PNG Auténticos del Logotipo Estándar (Sin '35 Aniversario') en Servidor para Header, Footer y Co-Branding |
+| [`TKT-076`](./TKT-076.md) | ✅ Desplegado en Vivo | `/noticias/:slug`, `Header`, `HeroRotor`, `CorporateRSE` | FIX/UI: Fix de Contraste Ilegible en Badge de Nota (`/noticias/:slug`), Colores Menú Nuestro Impacto, Limpieza Textos Internos y Pulido Móvil Tabs/Co-Branding |
+| [`TKT-077`](./TKT-077.md) | ✅ Desplegado en Vivo | Instancia WordPress `/wp/` | CONTENT/WP: Curación Inicial en WordPress (`/wp/`): Eliminar '¡Hola mundo!', Cargar Fotos Auténticas en Mediateca e Inyectar 2 Notas Ficticias Enriquecidas de Prueba |
+| [`TKT-078`](./TKT-078.md) | ✅ Desplegado en Vivo | `/admin-portada` + `/wp/wp-login.php` | ACCESS/OPS: Alta de Usuario de Prueba en WordPress (`/wp/`) y Entrega Privada de Credenciales Funcionales para `/admin-portada` y `/wp/wp-login.php` |
+
+---
+
+### Fase 8: Cierre Pre-UAT — Enlaces 404 y Envío Real SMTP de Formularios (`TKT-079` al `TKT-080`) 🔴 ACTIVO
+*Derivada de la Auditoría Pre-UAT del 16 de Diciembre de 2026 (previo a pruebas de Elliott Baldenebro)*
+
+| Folio Ticket | Estatus | Ámbito de Aplicación | Título Oficial y Alcance Técnico |
+| :---: | :---: | :--- | :--- |
+| [`TKT-079`](./TKT-079.md) | 🚀 Enviado a Resolve | `Footer`, `Header` / `siteData.ts`, `App.tsx` | FIX/ROUTING: Corrección de 3 Enlaces Internos Rotos (404) en Footer y Menú Empresas (RSE) + Alias de Redirección en Router |
+| [`TKT-080`](./TKT-080.md) | 🚀 Enviado a Resolve | `/api/cms/contact`, `/contacto/`, `/contacto-empresas/` | FEAT/BACKEND: Conexión Real SMTP de Formularios `/contacto/` y `/contacto-empresas/` hacia `elliott@uwchihuahua.org` (Reemplazo de Simulación `setTimeout`) |
