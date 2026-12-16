@@ -134,10 +134,11 @@
 
 ---
 
-### Fase 8: Cierre Pre-UAT — Enlaces 404 y Envío Real SMTP de Formularios (`TKT-079` al `TKT-080`) 🔴 ACTIVO
+### Fase 8: Cierre Pre-UAT — Enlaces 404, Envío Real SMTP de Formularios y Alta de Elliott (`TKT-079` al `TKT-081`) 🔴 ACTIVO
 *Derivada de la Auditoría Pre-UAT del 16 de Diciembre de 2026 (previo a pruebas de Elliott Baldenebro)*
 
 | Folio Ticket | Estatus | Ámbito de Aplicación | Título Oficial y Alcance Técnico |
 | :---: | :---: | :--- | :--- |
 | [`TKT-079`](./TKT-079.md) | 🚀 Enviado a Resolve | `Footer`, `Header` / `siteData.ts`, `App.tsx` | FIX/ROUTING: Corrección de 3 Enlaces Internos Rotos (404) en Footer y Menú Empresas (RSE) + Alias de Redirección en Router |
 | [`TKT-080`](./TKT-080.md) | 🚀 Enviado a Resolve | `/api/cms/contact`, `/contacto/`, `/contacto-empresas/` | FEAT/BACKEND: Conexión Real SMTP de Formularios `/contacto/` y `/contacto-empresas/` hacia `elliott@uwchihuahua.org` (Reemplazo de Simulación `setTimeout`) |
+| [`TKT-081`](./TKT-081.md) | 🚀 Enviado a Resolve | `/wp/wp-login.php` + `/admin-portada` | ACCESS/OPS: Alta de Usuario Administrador Propio para Elliott Baldenebro (`elliott@uwchihuahua.org`) en WordPress (`/wp/`) y CMS Portada (`/admin-portada`) con Entrega Privada a Dirección |
